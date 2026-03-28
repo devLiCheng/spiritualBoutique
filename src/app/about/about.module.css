@@ -1,0 +1,175 @@
+.hero {
+  height: 60vh;
+  min-height: 400px;
+  background: linear-gradient(to bottom, rgba(2, 26, 20, 0.8), var(--background)), 
+              url('https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&q=80&w=2040') center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 24px;
+  text-align: center;
+}
+
+.heroContent {
+  max-width: 800px;
+}
+
+.label {
+  font-size: 0.75rem;
+  color: var(--primary);
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+  display: block;
+}
+
+.title {
+  font-size: 3rem;
+  margin-bottom: 32px;
+  line-height: 1.1;
+}
+
+.title i, .sectionTitle i {
+  font-family: serif;
+  font-style: italic;
+  color: var(--secondary);
+}
+
+.lead {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  opacity: 0.8;
+}
+
+.storySection {
+  padding: 80px 24px;
+}
+
+.storyGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+}
+
+.storyItem {
+  text-align: center;
+}
+
+.storyBanner {
+  font-size: 0.7rem;
+  color: var(--secondary);
+  border: 1px solid var(--secondary);
+  padding: 4px 12px;
+  width: max-content;
+  margin: 0 auto 16px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.storyItem h3 {
+  font-size: 1.25rem;
+  margin-bottom: 12px;
+}
+
+.storyItem p {
+  font-size: 0.9rem;
+  opacity: 0.7;
+  line-height: 1.6;
+}
+
+.ritualSection {
+  background: var(--accent-muted);
+  padding: 100px 24px;
+  text-align: center;
+}
+
+.ritualContent {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.sectionTitle {
+  font-size: 2.5rem;
+  margin-bottom: 24px;
+}
+
+.ritualIcons {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  margin-top: 40px;
+}
+
+.ritualIcon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.85rem;
+  color: var(--primary);
+}
+
+.icon {
+  font-size: 2.5rem;
+}
+
+.sacredSection {
+  padding: 100px 24px;
+  background: linear-gradient(rgba(2, 26, 20, 0.9), rgba(2, 26, 20, 0.9)), 
+              url('https://images.unsplash.com/photo-1605296867304-46d5465a13f1?auto=format&fit=crop&q=80&w=2070') center/cover;
+  text-align: center;
+}
+
+.sacredContent {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.sacredContent p {
+  margin-bottom: 40px;
+  line-height: 1.8;
+  opacity: 0.8;
+}
+
+.journeySection {
+  padding: 120px 24px;
+  text-align: center;
+}
+
+.infinity {
+  font-size: 3rem;
+  color: var(--secondary);
+  margin-bottom: 24px;
+  display: block;
+}
+
+.journeyContent p {
+  font-family: serif;
+  font-style: italic;
+  font-size: 1.2rem;
+  margin-bottom: 48px;
+  opacity: 0.8;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.textBtn {
+  background: none;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  text-decoration: underline;
+  opacity: 0.6;
+}
+
+@media (min-width: 768px) {
+  .storyGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

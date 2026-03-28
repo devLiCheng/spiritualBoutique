@@ -1,0 +1,120 @@
+.header {
+  padding: 80px 24px 60px;
+  text-align: center;
+  background: radial-gradient(circle at top, rgba(14, 191, 150, 0.05), transparent);
+}
+
+.label {
+  font-size: 0.75rem;
+  color: var(--primary);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  display: block;
+}
+
+.title {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+.title i {
+  font-family: serif;
+  font-style: italic;
+  color: var(--secondary);
+}
+
+.searchBar {
+  max-width: 500px;
+  margin: 0 auto;
+  display: flex;
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: 30px;
+  padding: 4px 4px 4px 20px;
+  align-items: center;
+}
+
+.searchBar input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.searchBtn {
+  background: var(--primary);
+  color: #000;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.faqSection {
+  padding: 0 24px 80px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.faqGroup {
+  margin-bottom: 60px;
+}
+
+.categoryTitle {
+  font-size: 0.8rem;
+  color: var(--primary);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 32px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.questions {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.faqItem h3 {
+  font-size: 1.1rem;
+  margin-bottom: 12px;
+  color: #eaf7f4;
+}
+
+.answer {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  opacity: 0.7;
+}
+
+.contact {
+  padding: 0 24px 100px;
+}
+
+.contactCard {
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border);
+  padding: 48px 32px;
+  border-radius: 20px;
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.contactCard h3 {
+  font-size: 1.5rem;
+  margin-bottom: 16px;
+}
+
+.contactCard p {
+  margin-bottom: 32px;
+  opacity: 0.7;
+  line-height: 1.6;
+}

@@ -1,14 +1,15 @@
+import Link from 'next/link';
 import styles from '../page.module.css'; // Reusing some base styles
 import collectionStyles from './collections.module.css';
 
 export default function CollectionsPage() {
   const products = [
-    { id: 1, name: "Jade Serenity Bracelet", price: "$128", category: "Bracelets", icon: "📿" },
-    { id: 2, name: "Midnight Obsidian Pack", price: "$85", category: "Crystals", icon: "💎" },
-    { id: 3, name: "Ancient Forest Incense", price: "$42", category: "Incense", icon: "💨" },
-    { id: 4, name: "Zen Altar Bowl", price: "$156", category: "Ritual", icon: "✨" },
-    { id: 5, name: "Luminous Jade Pendant", price: "$210", category: "Jewelry", icon: "🌙" },
-    { id: 6, name: "Mantra Meditation Beads", price: "$65", category: "Ritual", icon: "⛩️" },
+    { id: "jadepf", name: "Jade Serenity Bracelet", price: "$128", category: "Bracelets", icon: "📿" },
+    { id: "obsidian", name: "Midnight Obsidian Pack", price: "$85", category: "Crystals", icon: "💎" },
+    { id: "incense", name: "Ancient Forest Incense", price: "$42", category: "Incense", icon: "💨" },
+    { id: "altar", name: "Zen Altar Bowl", price: "$156", category: "Ritual", icon: "✨" },
+    { id: "pendant", name: "Luminous Jade Pendant", price: "$210", category: "Jewelry", icon: "🌙" },
+    { id: "mala", name: "Mantra Meditation Beads", price: "$65", category: "Ritual", icon: "⛩️" },
   ];
 
   return (
@@ -26,7 +27,7 @@ export default function CollectionsPage() {
       <section className={styles.section}>
         <div className={collectionStyles.productGrid}>
           {products.map((product) => (
-            <div key={product.id} className={collectionStyles.productCard}>
+            <Link key={product.id} href={`/products/${product.id}`} className={collectionStyles.productCard}>
               <div className={collectionStyles.productImage}>
                 <span className={collectionStyles.productIcon}>{product.icon}</span>
               </div>
@@ -35,7 +36,7 @@ export default function CollectionsPage() {
                 <h3 className={collectionStyles.productName}>{product.name}</h3>
                 <span className={collectionStyles.productPrice}>{product.price}</span>
               </div>
-            </div>
+            </Link>
           ))}
         </div>
       </section>

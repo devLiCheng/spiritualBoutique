@@ -1,0 +1,203 @@
+.gallery {
+  padding: 40px 24px 20px;
+}
+
+.mainImage {
+  aspect-ratio: 1;
+  background: var(--accent-muted);
+  border: 1px solid var(--glass-border);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.pIcon {
+  font-size: 8rem;
+}
+
+.badge {
+  position: absolute;
+  top: 20px;
+  right: -30px;
+  background: var(--secondary);
+  color: #000;
+  font-size: 0.6rem;
+  font-weight: 700;
+  padding: 4px 40px;
+  transform: rotate(45deg);
+  letter-spacing: 0.1em;
+}
+
+.info {
+  padding: 0 24px 40px;
+}
+
+.name {
+  font-size: 1.75rem;
+  line-height: 1.2;
+  margin-bottom: 8px;
+  color: #eaf7f4;
+}
+
+.price {
+  font-size: 1.5rem;
+  color: var(--primary);
+  font-weight: 500;
+  margin-bottom: 24px;
+}
+
+.desc {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  opacity: 0.7;
+  margin-bottom: 32px;
+}
+
+.sizeSelect {
+  margin-bottom: 24px;
+}
+
+.sizeSelect span {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  opacity: 0.5;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.sizes {
+  display: flex;
+  gap: 8px;
+}
+
+.sizeBtn, .activeSize {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 1px solid var(--glass-border);
+  font-size: 0.8rem;
+  transition: all 0.2s;
+}
+
+.activeSize {
+  border-color: var(--primary);
+  background: rgba(14, 191, 150, 0.1);
+  color: var(--primary);
+}
+
+.essence {
+  padding: 40px 24px;
+  background: var(--accent-muted);
+}
+
+.essenceGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.label {
+  font-size: 0.75rem;
+  color: var(--primary);
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.essenceItem p {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  opacity: 0.7;
+}
+
+.zodiac {
+  padding: 60px 24px;
+}
+
+.zodiacHeader {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.zodiacHeader p {
+  font-size: 0.95rem;
+  opacity: 0.7;
+  line-height: 1.6;
+}
+
+.zodiacGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.zodiacItem {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.zodiacItem:hover {
+  transform: translateY(-4px);
+  border-color: var(--primary);
+}
+
+.zIcon {
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.zName {
+  font-size: 1rem;
+  font-weight: 500;
+  display: block;
+}
+
+.zStatus {
+  font-size: 0.7rem;
+  opacity: 0.5;
+  text-transform: uppercase;
+  margin-top: 4px;
+}
+
+.complementary {
+  padding: 40px 24px 100px;
+}
+
+.ritualGrid {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding-bottom: 12px;
+}
+
+.ritualCard {
+  min-width: 140px;
+  background: var(--glass-bg);
+  padding: 16px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.ritualIcon {
+  font-size: 2.5rem;
+  margin-bottom: 12px;
+}
+
+.ritualCard h4 {
+  font-size: 0.85rem;
+  margin-bottom: 4px;
+}
+
+.ritualCard span {
+  font-size: 0.8rem;
+  color: var(--primary);
+}
