@@ -1,0 +1,63 @@
+.bottomNav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  z-index: 1000;
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-top: 1px solid var(--glass-border);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.navItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  color: var(--foreground);
+  opacity: 0.7;
+  transition: opacity 0.2s, color 0.2s;
+  flex: 1;
+}
+
+.navItem.active {
+  opacity: 1;
+  color: var(--primary);
+}
+
+.navLabel {
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.iconWrapper {
+  font-size: 1.4rem;
+}
+
+.finderButton {
+  position: relative;
+  top: -12px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: #021a14;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(14, 191, 150, 0.4);
+  border: 4px solid var(--background);
+  transition: transform 0.2s;
+}
+
+.finderButton:hover {
+  transform: scale(1.1);
+}
